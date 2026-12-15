@@ -16,8 +16,8 @@ class Conversation(models.Model):
 
 class Message(models.Model):
     ROLE_CHOICES = [
-        {"user", "User"},
-        {"agent", "Agent"},
+        ("user", "User"),
+        ("agent", "Agent"),
     ]
     conversation = models.ForeignKey(Conversation, on_delete=models.CASCADE, related_name="messages")
     role = models.CharField(max_length=20, choices=ROLE_CHOICES)
@@ -29,12 +29,12 @@ class Message(models.Model):
 
 class AgentLog(models.Model):
     EVENT_CHOICES = [
-        {"support", "Suppot Agent"},
-        {"tool_call", "Tool Call"},
-        {"tool_result", "Tool Result"},
-        {"manager", "Manager Agent"},
-        {"risk", "Risk Agent"},
-        {"final", "Final Reply"},
+        ("support", "Support Agent"),
+        ("tool_call", "Tool Call"),
+        ("tool_result", "Tool Result"),
+        ("manager", "Manager Agent"),
+        ("risk", "Risk Agent"),
+        ("final", "Final Reply"),
     ]
     conversation = models.ForeignKey(Conversation, on_delete=models.CASCADE, related_name="agentlogs")
     #event: agent type thinking process
