@@ -28,4 +28,6 @@ urlpatterns = [
 #here we telling that when uer came into /login page trigger LoginView class render this template 
     path('logout/', auth_views.LogoutView.as_view(), name="logout"),
     path('orders/', include('orders.urls')),
+
+    path('support/', include('support.urls')),
 ]

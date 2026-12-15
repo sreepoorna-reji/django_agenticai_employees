@@ -137,3 +137,6 @@ MAILERS = {
 LOGIN_REDIRECT_URL  = '/orders/'
 LOGOUT_REDIRECT_URL = '/login/'
 LOGIN_URL = '/login/'
+
+GEMINI_API_KEY =config("GEMINI_API_KEY")
+API_KEY_MODEL =config("API_KEY_MODEL")
