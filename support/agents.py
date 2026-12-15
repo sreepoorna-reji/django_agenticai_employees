@@ -2,7 +2,7 @@ from google import genai
 from google.genai import types
 from decouple import config
 from django.conf import settings
-from .tools import get_order_details, get_refund_history, check_delivery_status
+from .tools import get_order_details, get_refund_history, check_delivery_status, get_customer_risk_profile 
 from .models import Conversation, Message, AgentLog
 
 
@@ -58,6 +58,31 @@ Important rules:
 - Base decision on facts — not emotions
 - Always give a specific reason for your decision
 - Keep your response concise and professional
+"""
+
+RISK_SYSTEM_PROMPT = """
+You are a fraud risk analyst at CoolBreeze AC.
+A support manager has sent you a customer profile for risk assessment.
+
+Your job:
+- Analyse the customer's order and refund patterns
+- Identify suspicious behaviour
+- Return a clear risk verdict
+
+Risk levels:
+- LOW — genuine customer, normal behaviour
+- MEDIUM — some suspicious signals, proceed with caution
+- HIGH — clear fraud pattern, recommend denial
+
+Your response format:
+- Risk Level: LOW / MEDIUM / HIGH
+- Key Signals: what you found suspicious or genuine
+- Recommendation: what manager should do
+
+Important:
+- Be objective — base verdict on data only
+- One bad refund does not make someone fraudulent
+- Look for patterns — not isolated incidents
 """
 
 
@@ -144,18 +169,60 @@ SUPPORT_TOOLS = [
     }
 ]
 
-GEMINI_TOOLS = [
-    types.Tool(
-        function_declarations=[
-            types.FunctionDeclaration(
-                name=t["name"],
-                description=t["description"],
-                parameters_json_schema=t["input_schema"],
-            )
-            for t in SUPPORT_TOOLS
-        ]
-    )
+MANAGER_TOOLS = [  #bridge b/w manager & risk
+    {
+        "name": "assess_fraud_risk",
+        "description": "Consult the risk agent to assess fraud risk for a customer. Use this when refund request looks suspicious or customer has multiple refund requests. Pass the user_id to get a risk verdict.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "user_id": {
+                    "type": "integer",
+                    "description": "The user ID to assess fraud risk for"
+                }
+            },
+            "required": ["user_id"]
+        }
+    }
 ]
+
+
+RISK_TOOLS = [
+    {
+        "name": "get_customer_risk_profile",
+        "description": "Get complete risk profile for a customer including order history, refund patterns and ratio. Use this to assess fraud risk.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "user_id": {
+                    "type": "integer",
+                    "description": "The user ID to assess risk for"
+                }
+            },
+            "required": ["user_id"]
+        }
+    }
+]
+
+def to_gemini_tools(tools):
+    """Convert Anthropic-style tool definitions into Gemini Tool declarations."""
+    return [
+        types.Tool(
+            function_declarations=[
+                types.FunctionDeclaration(
+                    name=t["name"],
+                    description=t["description"],
+                    parameters_json_schema=t["input_schema"],
+                )
+                for t in tools
+            ]
+        )
+    ]
+
+
+GEMINI_TOOLS = to_gemini_tools(SUPPORT_TOOLS)
+GEMINI_MANAGER_TOOLS = to_gemini_tools(MANAGER_TOOLS)
+GEMINI_RISK_TOOLS = to_gemini_tools(RISK_TOOLS)
 
 
 #execute tool -> bridge b/w python functions(tools)
@@ -176,7 +243,58 @@ def execute_tool(tool_name, tool_input):
         print("decision", decision)
         return decision
 
+    if tool_name == 'assess_fraud_risk':
+        user_id = tool_input['user_id']
+        print("Consulting risk agent for user==>", user_id)
+        verdict = run_risk_agent(user_id)
+        print("risk verdict==>", verdict)
+        return verdict 
+    
+    if tool_name == 'get_customer_risk_profile':
+        return get_customer_risk_profile(tool_input['user_id'])
+
     return {"error": f"Tool '{tool_name}' is not implemented yet."}
+
+
+def _run_agent_loop(messages, system_instruction, tools, fallback_text, label=""):
+    """Run a Gemini generate_content tool-calling loop until a text reply is returned."""
+    prefix = f"{label} " if label else ""
+    for _ in range(10):
+        response = client.models.generate_content(
+            model=gemini_model,
+            contents=messages,
+            config=types.GenerateContentConfig(
+                system_instruction=system_instruction,
+                tools=tools,
+                max_output_tokens=1024,
+            ),
+        )
+
+        print(f"{prefix}finish_reason==>", response.candidates[0].finish_reason)
+        print(f"{prefix}function_calls==>", response.function_calls)
+
+        if response.function_calls:
+            messages.append(response.candidates[0].content)
+
+            tool_parts = []
+            for call in response.function_calls:
+                print(f"{prefix}tool call==>", call.name)
+                print(f"{prefix}tool input==>", call.args)
+                result = execute_tool(call.name, call.args)
+                print(f"{prefix}tool result==>", result)
+                tool_parts.append(
+                    types.Part.from_function_response(
+                        name=call.name,
+                        response={"result": result},
+                    )
+                )
+
+            messages.append(types.Content(role="user", parts=tool_parts))
+            continue
+
+        return response.text or ""
+
+    return fallback_text
 
 
 #agent loop-> while loop until the task done
@@ -193,48 +311,12 @@ def run_support_agent(user_message, conversation_id, order_id, user_id):
             )
         )
 
-    for _ in range(10):
-        # send conversation to llm
-        response = client.models.generate_content(
-            model=gemini_model,
-            contents=conversation_messages,
-            config=types.GenerateContentConfig(
-                system_instruction=SUPPORT_SYSTEM_PROMPT + f"\n\nContext: this conversation about order #{order_id}, user: {user_id}",
-                tools=GEMINI_TOOLS,
-                max_output_tokens=1024,
-            ),
-        )
-
-        # print('response', response)
-        print("finish_reason==>", response.candidates[0].finish_reason)
-        print("function_calls==>", response.function_calls)
-
-        if response.function_calls:
-            conversation_messages.append(response.candidates[0].content)
-
-            tool_parts = []
-            for call in response.function_calls:
-                print("tool call==>", call.name)
-                print("tool input ==>", call.args)
-                result = execute_tool(call.name, call.args)
-                print('tool result', result)
-                tool_parts.append(
-                    types.Part.from_function_response(
-                        name=call.name,
-                        response={"result": result},
-                    )
-                )
-
-            conversation_messages.append(
-                types.Content(role="user", parts=tool_parts)
-            )
-            continue
-
-        final_text = response.text or ""
-        return final_text
-
-    return "Sorry, I couldn't complete that request right now. Please try again."
-
+    return _run_agent_loop(
+        messages=conversation_messages,
+        system_instruction=SUPPORT_SYSTEM_PROMPT + f"\n\nContext: this conversation about order #{order_id}, user: {user_id}",
+        tools=GEMINI_TOOLS,
+        fallback_text="Sorry, I couldn't complete that request right now. Please try again.",
+    )
 
 
 def run_manager_agent(case_summary):
@@ -245,34 +327,32 @@ def run_manager_agent(case_summary):
         )
     ]
 
-    for _ in range(10):
-        response = client.models.generate_content(
-            model=gemini_model,
-            contents=manager_messages,
-            config=types.GenerateContentConfig(
-                system_instruction=MANAGER_SYSTEM_PROMPT,
-                max_output_tokens=1024,
-            ),
-        )
+    return _run_agent_loop(
+        messages=manager_messages,
+        system_instruction=MANAGER_SYSTEM_PROMPT,
+        tools=GEMINI_MANAGER_TOOLS,
+        fallback_text="Unable to reach a decision.",
+        label="manager",
+    )
 
-        if response.function_calls:
-            manager_messages.append(response.candidates[0].content)
 
-            tool_parts = []
-            for call in response.function_calls:
-                result = execute_tool(call.name, call.args)
-                tool_parts.append(
-                    types.Part.from_function_response(
-                        name=call.name,
-                        response={"result": result},
-                    )
+def run_risk_agent(user_id):
+    risk_messages = [
+        types.Content(
+            role="user",
+            parts=[
+                types.Part.from_text(
+                    text=f"Please assess the fraud risk for user id {user_id}, use your tool to get their profile and return a verdict."
                 )
+            ],
+        )
+    ]
 
-            manager_messages.append(
-                types.Content(role="user", parts=tool_parts)
-            )
-            continue
+    return _run_agent_loop(
+        messages=risk_messages,
+        system_instruction=RISK_SYSTEM_PROMPT,
+        tools=GEMINI_RISK_TOOLS,
+        fallback_text="Unable to assess fraud risk.",
+        label="risk",
+    )
 
-        return response.text or ""
-
-    return "Unable to reach a decision."
