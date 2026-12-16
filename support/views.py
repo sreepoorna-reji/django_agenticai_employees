@@ -6,7 +6,7 @@ from django.http import  JsonResponse
 import time 
 from orders.models import Order
 from support.agents import run_support_agent
-
+from django.contrib.admin.views.decorators import staff_member_required
 
 
 def chat(request, order_id):
@@ -29,3 +29,26 @@ def chat(request, order_id):
 
         # time.sleep(5)
         return JsonResponse({"reply": reply})
+
+@staff_member_required  #the staff members only see the dashboard not for others to see
+def dashboard(request): #conversation listing
+    conversations = Conversation.objects.all().order_by("-created_at")
+    print("conversations==>", conversations)
+    context = {
+        'conversations': conversations,
+    }
+    return render(request, "support/dashboard.html", context)
+
+def conversation_detail(request, conversation_id):
+    conversation = get_object_or_404(Conversation, id=conversation_id)
+    messages = conversation.messages.order_by("-created_at")
+    agentlogs = conversation.agentlogs.order_by("created_at")
+    print("conversation==>", conversation)
+    print("messages", messages),
+    print("agentlogs", agentlogs)
+    context = {
+        "conversation": conversation,
+        "messages": messages,
+        "agentlogs": agentlogs
+    }
+    return render(request, "support/conversation_detail.html", context)
