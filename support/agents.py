@@ -226,7 +226,7 @@ GEMINI_RISK_TOOLS = to_gemini_tools(RISK_TOOLS)
 
 
 #execute tool -> bridge b/w python functions(tools)
-def execute_tool(tool_name, tool_input):
+def execute_tool(tool_name, tool_input, conversation=None):
     if tool_name == "get_order_details":
         return get_order_details(tool_input["order_id"])
 
@@ -239,14 +239,14 @@ def execute_tool(tool_name, tool_input):
     if tool_name == "escalate_to_manager":
         case_summary = tool_input["case_summary"]
         print("escalating to manager", case_summary)
-        decision = run_manager_agent(case_summary)
+        decision = run_manager_agent(case_summary, conversation=conversation)
         print("decision", decision)
         return decision
 
     if tool_name == 'assess_fraud_risk':
         user_id = tool_input['user_id']
         print("Consulting risk agent for user==>", user_id)
-        verdict = run_risk_agent(user_id)
+        verdict = run_risk_agent(user_id, conversation=conversation)
         print("risk verdict==>", verdict)
         return verdict 
     
@@ -256,7 +256,15 @@ def execute_tool(tool_name, tool_input):
     return {"error": f"Tool '{tool_name}' is not implemented yet."}
 
 
-def _run_agent_loop(messages, system_instruction, tools, fallback_text, label=""):
+def _run_agent_loop(
+    messages,
+    system_instruction,
+    tools,
+    fallback_text,
+    label="",
+    conversation=None,
+    final_event_type="final",
+):
     """Run a Gemini generate_content tool-calling loop until a text reply is returned."""
     prefix = f"{label} " if label else ""
     for _ in range(10):
@@ -278,9 +286,24 @@ def _run_agent_loop(messages, system_instruction, tools, fallback_text, label=""
 
             tool_parts = []
             for call in response.function_calls:
+                if conversation:
+                    AgentLog.objects.create(
+                        conversation=conversation,
+                        event_type="tool_call",
+                        message=f"Calling tool {call.name} with {call.args}",
+                    )
+
                 print(f"{prefix}tool call==>", call.name)
                 print(f"{prefix}tool input==>", call.args)
-                result = execute_tool(call.name, call.args)
+                result = execute_tool(call.name, call.args, conversation=conversation)
+
+                if conversation:
+                    AgentLog.objects.create(
+                        conversation=conversation,
+                        event_type="tool_result",
+                        message=f"{call.name} returned: {result}",
+                    )
+
                 print(f"{prefix}tool result==>", result)
                 tool_parts.append(
                     types.Part.from_function_response(
@@ -292,7 +315,14 @@ def _run_agent_loop(messages, system_instruction, tools, fallback_text, label=""
             messages.append(types.Content(role="user", parts=tool_parts))
             continue
 
-        return response.text or ""
+        final_text = response.text or ""
+        if conversation:
+            AgentLog.objects.create(
+                conversation=conversation,
+                event_type=final_event_type,
+                message=final_text,
+            )
+        return final_text
 
     return fallback_text
 
@@ -316,10 +346,11 @@ def run_support_agent(user_message, conversation_id, order_id, user_id):
         system_instruction=SUPPORT_SYSTEM_PROMPT + f"\n\nContext: this conversation about order #{order_id}, user: {user_id}",
         tools=GEMINI_TOOLS,
         fallback_text="Sorry, I couldn't complete that request right now. Please try again.",
+        conversation=conv,
     )
 
 
-def run_manager_agent(case_summary):
+def run_manager_agent(case_summary, conversation=None):
     manager_messages = [
         types.Content(
             role="user",  # user is task giver
@@ -333,10 +364,12 @@ def run_manager_agent(case_summary):
         tools=GEMINI_MANAGER_TOOLS,
         fallback_text="Unable to reach a decision.",
         label="manager",
+        conversation=conversation,
+        final_event_type="manager",
     )
 
 
-def run_risk_agent(user_id):
+def run_risk_agent(user_id, conversation=None):
     risk_messages = [
         types.Content(
             role="user",
@@ -354,5 +387,9 @@ def run_risk_agent(user_id):
         tools=GEMINI_RISK_TOOLS,
         fallback_text="Unable to assess fraud risk.",
         label="risk",
+        conversation=conversation,
+        final_event_type="risk",
     )
+
+
 
