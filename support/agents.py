@@ -4,7 +4,7 @@ from decouple import config
 from django.conf import settings
 from .tools import get_order_details, get_refund_history, check_delivery_status, get_customer_risk_profile 
 from .models import Conversation, Message, AgentLog
-
+from .event_queue import publish, DONE
 
 #initialize gemini client
 client = genai.Client(api_key=settings.GEMINI_API_KEY)
@@ -256,6 +256,18 @@ def execute_tool(tool_name, tool_input, conversation=None):
     return {"error": f"Tool '{tool_name}' is not implemented yet."}
 
 
+def _log_and_publish(conversation, event_type, message):
+    """Persist an AgentLog entry and publish the event to live SSE subscribers."""
+    if not conversation:
+        return
+    publish(conversation.id, {"type": event_type, "message": message})
+    AgentLog.objects.create(
+        conversation=conversation,
+        event_type=event_type,
+        message=message,
+    )
+
+
 def _run_agent_loop(
     messages,
     system_instruction,
@@ -286,23 +298,21 @@ def _run_agent_loop(
 
             tool_parts = []
             for call in response.function_calls:
-                if conversation:
-                    AgentLog.objects.create(
-                        conversation=conversation,
-                        event_type="tool_call",
-                        message=f"Calling tool {call.name} with {call.args}",
-                    )
+                _log_and_publish(
+                    conversation,
+                    "tool_call",
+                    f"Calling tool {call.name} with {call.args}",
+                )
 
                 print(f"{prefix}tool call==>", call.name)
                 print(f"{prefix}tool input==>", call.args)
                 result = execute_tool(call.name, call.args, conversation=conversation)
 
-                if conversation:
-                    AgentLog.objects.create(
-                        conversation=conversation,
-                        event_type="tool_result",
-                        message=f"{call.name} returned: {result}",
-                    )
+                _log_and_publish(
+                    conversation,
+                    "tool_result",
+                    f"{call.name} returned: {result}",
+                )
 
                 print(f"{prefix}tool result==>", result)
                 tool_parts.append(
@@ -315,15 +325,14 @@ def _run_agent_loop(
             messages.append(types.Content(role="user", parts=tool_parts))
             continue
 
-        final_text = response.text or ""
-        if conversation:
-            AgentLog.objects.create(
-                conversation=conversation,
-                event_type=final_event_type,
-                message=final_text,
-            )
-        return final_text
+        final_reply = response.text or ""
+        _log_and_publish(conversation, final_event_type, final_reply)
+        if conversation and final_event_type == "final":
+            publish(conversation.id, DONE)
+        return final_reply
 
+    if conversation and final_event_type == "final":
+        publish(conversation.id, DONE)
     return fallback_text
 
 
@@ -351,6 +360,12 @@ def run_support_agent(user_message, conversation_id, order_id, user_id):
 
 
 def run_manager_agent(case_summary, conversation=None):
+    _log_and_publish(
+        conversation,
+        "manager",
+        f"Case received for review: {case_summary[:200]}",
+    )
+
     manager_messages = [
         types.Content(
             role="user",  # user is task giver
@@ -370,6 +385,12 @@ def run_manager_agent(case_summary, conversation=None):
 
 
 def run_risk_agent(user_id, conversation=None):
+    _log_and_publish(
+        conversation,
+        "risk",
+        f"Assessing fraud risk for user {user_id}",
+    )
+
     risk_messages = [
         types.Content(
             role="user",
