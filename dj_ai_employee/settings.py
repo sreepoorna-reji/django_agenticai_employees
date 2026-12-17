@@ -27,7 +27,24 @@ SECRET_KEY = config("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', default=False, cast=bool)
 
-ALLOWED_HOSTS = config("ALLOWED_HOST").split(",")
+ALLOWED_HOSTS = [
+    h.strip()
+    for h in config(
+        "ALLOWED_HOSTS",
+        default=config("ALLOWED_HOST", default="localhost,127.0.0.1"),
+    ).split(",")
+    if h.strip()
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    o.strip()
+    for o in config("CSRF_TRUSTED_ORIGINS", default="").split(",")
+    if o.strip()
+] or [
+    f"https://{host}"
+    for host in ALLOWED_HOSTS
+    if host not in ("*", "localhost", "127.0.0.1") and not host.startswith(".")
+]
 
 
 # Application definition
@@ -45,7 +62,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
-    'whitenoise.middelware.WhiteNoiseMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -143,4 +160,11 @@ GEMINI_API_KEY =config("GEMINI_API_KEY")
 API_KEY_MODEL =config("API_KEY_MODEL")
 
 
-STATICFILES_STORAGE = 'whitenoise.storage.StaticFileStorage' #telling to django use the whitenoise for static file in production
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.StaticFilesStorage",
+    },
+}
