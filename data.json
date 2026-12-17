@@ -1,0 +1,3013 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$3eUuzWwlcNz21TJdY7Tuqh$vSZNbUhqLW3pBs8UHIX2nVy/7wrqpa1ZL3LZT4QpJyc=",
+    "last_login": "2026-12-17T06:58:57.332Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "Admin",
+    "last_name": "",
+    "email": "admin@coolbreeze.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2024-01-01T00:00:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$3eUuzWwlcNz21TJdY7Tuqh$vSZNbUhqLW3pBs8UHIX2nVy/7wrqpa1ZL3LZT4QpJyc=",
+    "last_login": "2026-12-15T09:17:59.377Z",
+    "is_superuser": false,
+    "username": "rathan",
+    "first_name": "Rathan",
+    "last_name": "Kumar",
+    "email": "rathan.kumar@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2024-01-01T00:00:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$3eUuzWwlcNz21TJdY7Tuqh$vSZNbUhqLW3pBs8UHIX2nVy/7wrqpa1ZL3LZT4QpJyc=",
+    "last_login": "2026-12-17T06:57:26.347Z",
+    "is_superuser": false,
+    "username": "priya",
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "email": "priya.sharma@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2024-01-01T00:00:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$3eUuzWwlcNz21TJdY7Tuqh$vSZNbUhqLW3pBs8UHIX2nVy/7wrqpa1ZL3LZT4QpJyc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "arjun",
+    "first_name": "Arjun",
+    "last_name": "Nair",
+    "email": "arjun.nair@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2024-01-01T00:00:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$rN6rSZWWNI0q9K4FuuygDD$Uh0A57LEiFvgsdHDA/cFQQUiw+l8APhQ/avLvLxrtqc=",
+    "last_login": "2026-12-15T11:06:38.298Z",
+    "is_superuser": false,
+    "username": "fraud_test",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "fraud.test@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2024-01-01T00:00:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7hyrc99hu6871w635g0stooilxj6xemj",
+  "fields": {
+    "session_data": ".eJxVjMEOgjAQRP-lZ9OwW0oXj975hmbbLhY1kFA4Gf_dknDQ22Tem3krz_uW_V5k9VNSVwXq8tsFjk-ZD5AePN8XHZd5W6egD0WftOhhSfK6ne7fQeaS61p6GQnAtURBkFmMI0dsGsCItjNse0aMtsYE1BhANjUiQzfaQK36fAHK4zbX:1xe5Ra:T9i0rvUDrRPJyXq84pI3THS-NNcpb3HKiAIr5qGTxcc",
+    "expire_date": "2026-12-31T06:58:26.208Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9ihagkhtmtx36b7bblva356f5n155xsf",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyFlKWXr0Xu_gSywlaqBpLQn479Lkx70Npn3Zt7C0b4lt1de3RLFVWhx-e08hSfnA8QH5XuRoeRtXbw8FHnSKqcS-XU73b-DRDW1NY88o1K2R_QMRKwtWiTdKQhgBk1mJIBgWowKO62AdItAapiNx158vswVNtk:1xe5Qc:Mmsi7XrTtsXPmPZmeU3HdEZ2s6zm5LboNi-uqUZv85o",
+    "expire_date": "2026-12-31T06:57:26.382Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "kxl0c6ahqtj2lgjjn5guk83whdp74qtp",
+  "fields": {
+    "session_data": ".eJxVjMEOgjAQRP-lZ9OwW0oXj975hmbbLhY1kFA4Gf_dknDQ22Tem3krz_uW_V5k9VNSVwXq8tsFjk-ZD5AePN8XHZd5W6egD0WftOhhSfK6ne7fQeaS61p6GQnAtURBkFmMI0dsGsCItjNse0aMtsYE1BhANjUiQzfaQK36fAHK4zbX:1xdi3E:HxocqSEjgF2cTSXDzSsX2tVprb9k-aGngn0DuL83yZU",
+    "expire_date": "2026-12-30T05:59:44.079Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "q2e81oqm9dzzrswpb3shm9b00qd55uoe",
+  "fields": {
+    "session_data": ".eJxVjMEOgjAQRP-lZ9OwW0oXj975hmbbLhY1kFA4Gf_dknDQ22Tem3krz_uW_V5k9VNSVwXq8tsFjk-ZD5AePN8XHZd5W6egD0WftOhhSfK6ne7fQeaS61p6GQnAtURBkFmMI0dsGsCItjNse0aMtsYE1BhANjUiQzfaQK36fAHK4zbX:1xe5S5:eFp5ne2LxHlecuIdde8FpAai2bxCgF7QBn4JJWvCkEY",
+    "expire_date": "2026-12-31T06:58:57.337Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "t2jbw4ceo27qzaq22xwe4bkqfoj6as5v",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hAGSgGX7nsGwjCjVA0kpV0Z765NutDtf-_9l4hpW0vcOi9xJnEWIE6_G6b84LoDuqd6azK3ui4zyl2RB-1yasTPy-H-HZTUy7f2zhgECmQhKQJIOlhS7AdAxUEZxhGuzgVnkQbIwTBrrzQ5tCMqi-L9Ac02N2U:1xbyRD:RgaqBdpozml9U5pcT87dyeX-uqEbO6iCx1-uYOyKGcw",
+    "expire_date": "2026-12-25T11:05:19.119Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "u2863tyj9g6rpmqezlnhx8c9wndnfmqa",
+  "fields": {
+    "session_data": ".eJxVjMEOgjAQRP-lZ9OwW0oXj975hmbbLhY1kFA4Gf_dknDQ22Tem3krz_uW_V5k9VNSVwXq8tsFjk-ZD5AePN8XHZd5W6egD0WftOhhSfK6ne7fQeaS61p6GQnAtURBkFmMI0dsGsCItjNse0aMtsYE1BhANjUiQzfaQK36fAHK4zbX:1xdQLS:YXxLKBZtMGX0A2Zbl5L3KGf5ECZJyRrNNf8L59TsEoM",
+    "expire_date": "2026-12-29T11:05:22.498Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yapxib7vp8d55y0y7nyw3qpde8dg0avr",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hAGSgGX7nsGwjCjVA0kpV0Z765NutDtf-_9l4hpW0vcOi9xJnEWIE6_G6b84LoDuqd6azK3ui4zyl2RB-1yasTPy-H-HZTUy7f2zhgECmQhKQJIOlhS7AdAxUEZxhGuzgVnkQbIwTBrrzQ5tCMqi-L9Ac02N2U:1xbyR1:q8BRDKYyEk2A7yaqtB3aJ5cL1JcfseSyBP2OoE8Jn6k",
+    "expire_date": "2026-12-25T11:05:07.273Z"
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 1,
+  "fields": {
+    "name": "CoolBreeze 1 Ton 3 Star Window AC",
+    "description": "Energy efficient 1 ton window AC with 3 star rating, auto restart, sleep mode and dust filter. Ideal for rooms up to 120 sq ft.",
+    "price": "28999.00",
+    "category": "Window AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 2,
+  "fields": {
+    "name": "CoolBreeze 1.5 Ton 3 Star Split AC",
+    "description": "1.5 ton split AC with 3 star rating, turbo cool technology, auto clean and dehumidifier function. Ideal for rooms up to 180 sq ft.",
+    "price": "34999.00",
+    "category": "Split AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 3,
+  "fields": {
+    "name": "CoolBreeze 1.5 Ton 5 Star Inverter Split AC",
+    "description": "Premium 1.5 ton inverter split AC with 5 star rating, wifi control, auto diagnosis and 4 way swing. Ideal for rooms up to 180 sq ft.",
+    "price": "42999.00",
+    "category": "Split AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 4,
+  "fields": {
+    "name": "CoolBreeze 2 Ton 3 Star Split AC",
+    "description": "Heavy duty 2 ton split AC with 3 star rating, rapid cooling, self cleaning filter and auto restart after power cut. Ideal for rooms up to 240 sq ft.",
+    "price": "45999.00",
+    "category": "Split AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 5,
+  "fields": {
+    "name": "CoolBreeze 1 Ton 5 Star Inverter Split AC",
+    "description": "Compact 1 ton inverter split AC with 5 star rating, voice control, pm 2.5 filter and weekly timer. Ideal for rooms up to 120 sq ft.",
+    "price": "38999.00",
+    "category": "Split AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 6,
+  "fields": {
+    "name": "CoolBreeze 2 Ton 5 Star Inverter Cassette AC",
+    "description": "Commercial grade 2 ton cassette AC with 5 star inverter rating, 360 degree airflow, central drain pump and remote diagnostics. Ideal for offices up to 300 sq ft.",
+    "price": "68999.00",
+    "category": "Cassette AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 7,
+  "fields": {
+    "name": "CoolBreeze 1.5 Ton Portable AC",
+    "description": "No installation required portable AC with 1.5 ton capacity, dual fan speed, dehumidifier mode and 24 hour timer. Ideal for temporary cooling needs.",
+    "price": "32999.00",
+    "category": "Portable AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 8,
+  "fields": {
+    "name": "CoolBreeze 2 Ton Tower AC",
+    "description": "Floor standing 2 ton tower AC with inverter technology, 7 speed fan, air purifier with HEPA filter and child lock. Ideal for large halls up to 280 sq ft.",
+    "price": "55999.00",
+    "category": "Tower AC",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 9,
+  "fields": {
+    "name": "CoolBreeze AC Voltage Stabilizer 5KVA",
+    "description": "Heavy duty voltage stabilizer for ACs up to 2 ton. Protects against voltage fluctuations between 90V to 290V with time delay and digital display.",
+    "price": "4999.00",
+    "category": "Accessories",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.product",
+  "pk": 10,
+  "fields": {
+    "name": "CoolBreeze Universal AC Remote Control",
+    "description": "Universal remote compatible with all CoolBreeze AC models. Features LCD display, timer, sleep mode and turbo button. Includes 2 AAA batteries.",
+    "price": "899.00",
+    "category": "Accessories",
+    "in_stock": true
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "rathan"
+    ],
+    "product": 3,
+    "product_name": "CoolBreeze 1.5 Ton 5 Star Inverter Split AC",
+    "amount": "42999.00",
+    "status": "dispatched",
+    "carrier": "BlueDart",
+    "tracking_number": "BD99281733",
+    "delivery": "14, Residency Road, Shivajinagar, Bangalore - 560025",
+    "created_at": "2025-04-26T10:30:00Z",
+    "updated_at": "2025-04-26T10:30:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "rathan"
+    ],
+    "product": 2,
+    "product_name": "CoolBreeze 1.5 Ton 3 Star Split AC",
+    "amount": "34999.00",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking_number": "DL44729103",
+    "delivery": "14, Residency Road, Shivajinagar, Bangalore - 560025",
+    "created_at": "2025-03-11T14:00:00Z",
+    "updated_at": "2025-03-11T14:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "rathan"
+    ],
+    "product": 9,
+    "product_name": "CoolBreeze AC Voltage Stabilizer 5KVA",
+    "amount": "4999.00",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking_number": "DL88103742",
+    "delivery": "14, Residency Road, Shivajinagar, Bangalore - 560025",
+    "created_at": "2025-02-16T09:15:00Z",
+    "updated_at": "2025-02-16T09:15:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "rathan"
+    ],
+    "product": 10,
+    "product_name": "CoolBreeze Universal AC Remote Control",
+    "amount": "899.00",
+    "status": "cancelled",
+    "carrier": "",
+    "tracking_number": "",
+    "delivery": "14, Residency Road, Shivajinagar, Bangalore - 560025",
+    "created_at": "2025-04-28T16:45:00Z",
+    "updated_at": "2025-04-28T16:45:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "rathan"
+    ],
+    "product": 5,
+    "product_name": "CoolBreeze 1 Ton 5 Star Inverter Split AC",
+    "amount": "38999.00",
+    "status": "pending",
+    "carrier": "",
+    "tracking_number": "",
+    "delivery": "14, Residency Road, Shivajinagar, Bangalore - 560025",
+    "created_at": "2025-04-30T20:00:00Z",
+    "updated_at": "2025-04-30T20:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "priya"
+    ],
+    "product": 6,
+    "product_name": "CoolBreeze 2 Ton 5 Star Inverter Cassette AC",
+    "amount": "68999.00",
+    "status": "dispatched",
+    "carrier": "Ekart",
+    "tracking_number": "EK556612309",
+    "delivery": "7, Linking Road, Bandra West, Mumbai - 400050",
+    "created_at": "2025-04-27T11:00:00Z",
+    "updated_at": "2025-04-27T11:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "priya"
+    ],
+    "product": 4,
+    "product_name": "CoolBreeze 2 Ton 3 Star Split AC",
+    "amount": "45999.00",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking_number": "BD77412390",
+    "delivery": "7, Linking Road, Bandra West, Mumbai - 400050",
+    "created_at": "2025-03-01T08:30:00Z",
+    "updated_at": "2025-03-01T08:30:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "arjun"
+    ],
+    "product": 1,
+    "product_name": "CoolBreeze 1 Ton 3 Star Window AC",
+    "amount": "28999.00",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking_number": "DL33219876",
+    "delivery": "23, Anna Salai, Teynampet, Chennai - 600018",
+    "created_at": "2025-03-15T13:20:00Z",
+    "updated_at": "2025-03-15T13:20:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "arjun"
+    ],
+    "product": 8,
+    "product_name": "CoolBreeze 2 Ton Tower AC",
+    "amount": "55999.00",
+    "status": "dispatched",
+    "carrier": "BlueDart",
+    "tracking_number": "BD10293847",
+    "delivery": "23, Anna Salai, Teynampet, Chennai - 600018",
+    "created_at": "2025-04-25T17:10:00Z",
+    "updated_at": "2025-04-25T17:10:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "priya"
+    ],
+    "product": 7,
+    "product_name": "CoolBreeze 1.5 Ton Portable AC",
+    "amount": "32999.00",
+    "status": "pending",
+    "carrier": "",
+    "tracking_number": "",
+    "delivery": "7, Linking Road, Bandra West, Mumbai - 400050",
+    "created_at": "2025-05-01T10:00:00Z",
+    "updated_at": "2025-05-01T10:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "fraud_test"
+    ],
+    "product": 1,
+    "product_name": "CoolBreeze 1.5 Ton 5 Star Inverter Split AC",
+    "amount": "42999.00",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking_number": "BD11111111",
+    "delivery": "22, MG Road, Pune - 411001",
+    "created_at": "2025-01-10T10:00:00Z",
+    "updated_at": "2025-01-10T10:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "fraud_test"
+    ],
+    "product": 2,
+    "product_name": "CoolBreeze 1.5 Ton 3 Star Split AC",
+    "amount": "34999.00",
+    "status": "delivered",
+    "carrier": "Delhivery",
+    "tracking_number": "DL22222222",
+    "delivery": "22, MG Road, Pune - 411001",
+    "created_at": "2025-02-05T10:00:00Z",
+    "updated_at": "2025-02-05T10:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "fraud_test"
+    ],
+    "product": 3,
+    "product_name": "CoolBreeze 2 Ton 3 Star Split AC",
+    "amount": "45999.00",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking_number": "BD33333333",
+    "delivery": "22, MG Road, Pune - 411001",
+    "created_at": "2025-03-01T10:00:00Z",
+    "updated_at": "2025-03-01T10:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "fraud_test"
+    ],
+    "product": 4,
+    "product_name": "CoolBreeze 1 Ton 5 Star Inverter Split AC",
+    "amount": "38999.00",
+    "status": "delivered",
+    "carrier": "Ekart",
+    "tracking_number": "EK44444444",
+    "delivery": "22, MG Road, Pune - 411001",
+    "created_at": "2025-03-20T10:00:00Z",
+    "updated_at": "2025-03-20T10:00:00Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "fraud_test"
+    ],
+    "product": 5,
+    "product_name": "CoolBreeze 2 Ton 5 Star Inverter Cassette AC",
+    "amount": "68999.00",
+    "status": "delivered",
+    "carrier": "BlueDart",
+    "tracking_number": "BD55555555",
+    "delivery": "22, MG Road, Pune - 411001",
+    "created_at": "2025-04-10T10:00:00Z",
+    "updated_at": "2025-04-10T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 1,
+  "fields": {
+    "order": 3,
+    "user": [
+      "rathan"
+    ],
+    "reason": "Stabilizer stopped working after 3 days. AC not turning on.",
+    "status": "approved",
+    "created_at": "2025-02-20T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "user": [
+      "rathan"
+    ],
+    "reason": "AC is making loud noise during operation. Not acceptable.",
+    "status": "denied",
+    "created_at": "2025-03-20T14:30:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 3,
+  "fields": {
+    "order": 7,
+    "user": [
+      "priya"
+    ],
+    "reason": "AC not cooling properly even after installation by technician.",
+    "status": "approved",
+    "created_at": "2025-03-10T09:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 4,
+  "fields": {
+    "order": 8,
+    "user": [
+      "arjun"
+    ],
+    "reason": "Window AC leaking water inside the room.",
+    "status": "pending",
+    "created_at": "2025-03-25T16:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 5,
+  "fields": {
+    "order": 1,
+    "user": [
+      "rathan"
+    ],
+    "reason": "AC dispatched 5 days ago but not delivered yet. Want refund.",
+    "status": "pending",
+    "created_at": "2025-04-30T11:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 6,
+  "fields": {
+    "order": 11,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "AC stopped working after 2 days",
+    "status": "approved",
+    "created_at": "2025-01-12T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 7,
+  "fields": {
+    "order": 11,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "Wrong model delivered",
+    "status": "denied",
+    "created_at": "2025-01-20T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 8,
+  "fields": {
+    "order": 12,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "AC making loud noise",
+    "status": "denied",
+    "created_at": "2025-02-08T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 9,
+  "fields": {
+    "order": 12,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "Product not as described",
+    "status": "denied",
+    "created_at": "2025-02-15T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 10,
+  "fields": {
+    "order": 13,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "AC not cooling properly",
+    "status": "approved",
+    "created_at": "2025-03-05T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 11,
+  "fields": {
+    "order": 14,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "Received damaged product",
+    "status": "denied",
+    "created_at": "2025-03-25T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 12,
+  "fields": {
+    "order": 15,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "AC compressor not working",
+    "status": "pending",
+    "created_at": "2025-04-12T10:00:00Z"
+  }
+},
+{
+  "model": "orders.refundrequest",
+  "pk": 13,
+  "fields": {
+    "order": 13,
+    "user": [
+      "fraud_test"
+    ],
+    "reason": "Want to return — changed my mind",
+    "status": "denied",
+    "created_at": "2025-03-10T10:00:00Z"
+  }
+},
+{
+  "model": "support.conversation",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "priya"
+    ],
+    "order": 6,
+    "created_at": "2026-12-17T10:28:09.518Z"
+  }
+},
+{
+  "model": "support.message",
+  "pk": 173,
+  "fields": {
+    "conversation": 7,
+    "role": "user",
+    "content": "hey",
+    "created_at": "2026-12-17T10:28:09.518Z"
+  }
+},
+{
+  "model": "support.message",
+  "pk": 174,
+  "fields": {
+    "conversation": 7,
+    "role": "agent",
+    "content": "Hello! I can see you are reaching out regarding order number 6 for the CoolBreeze 2 Ton 5 Star Inverter Cassette AC. How can I assist you with your order today?",
+    "created_at": "2026-12-17T10:28:11.074Z"
+  }
+},
+{
+  "model": "support.message",
+  "pk": 175,
+  "fields": {
+    "conversation": 7,
+    "role": "user",
+    "content": "i need refund",
+    "created_at": "2026-12-17T10:30:42.209Z"
+  }
+},
+{
+  "model": "support.message",
+  "pk": 176,
+  "fields": {
+    "conversation": 7,
+    "role": "agent",
+    "content": "I understand you are looking for a refund on your order, but since this order was placed some time ago, I have shared your case details with my manager. I will review their decision and get back to you shortly regarding the status of your request.",
+    "created_at": "2026-12-17T10:31:01.782Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 135,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool get_order_details with {'order_id': 6}",
+    "created_at": "2026-12-17T10:28:10.199Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 136,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "get_order_details returned: {'order_id': 6, 'product_name': 'CoolBreeze 2 Ton 5 Star Inverter Cassette AC', 'amount': '68999.00', 'status': 'dispatched', 'carrier': 'Ekart', 'tracking_number': 'EK556612309', 'delivery_address': '7, Linking Road, Bandra West, Mumbai - 400050', 'ordered_on': '27 Apr 25', 'days_since_order': 598}",
+    "created_at": "2026-12-17T10:28:10.199Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 137,
+  "fields": {
+    "conversation": 7,
+    "event_type": "final",
+    "message": "Hello! I can see you are reaching out regarding order number 6 for the CoolBreeze 2 Ton 5 Star Inverter Cassette AC. How can I assist you with your order today?",
+    "created_at": "2026-12-17T10:28:11.069Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 138,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool get_order_details with {'order_id': 6}",
+    "created_at": "2026-12-17T10:30:43.299Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 139,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "get_order_details returned: {'order_id': 6, 'product_name': 'CoolBreeze 2 Ton 5 Star Inverter Cassette AC', 'amount': '68999.00', 'status': 'dispatched', 'carrier': 'Ekart', 'tracking_number': 'EK556612309', 'delivery_address': '7, Linking Road, Bandra West, Mumbai - 400050', 'ordered_on': '27 Apr 25', 'days_since_order': 598}",
+    "created_at": "2026-12-17T10:30:43.315Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 140,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool get_refund_history with {'user_id': 3}",
+    "created_at": "2026-12-17T10:30:45.224Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 141,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "get_refund_history returned: {'total_refund_requests': 1, 'history': [{'order_id': 7, 'product': 'CoolBreeze 2 Ton 3 Star Split AC', 'reason': 'AC not cooling properly even after installation by technician.', 'status': 'approved', 'requested_on': '10 Mar 25'}]}",
+    "created_at": "2026-12-17T10:30:45.249Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 142,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool search_knowledge_base with {'query': 'refund policy return window days limit'}",
+    "created_at": "2026-12-17T10:30:45.973Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 143,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "search_knowledge_base returned: {'error': \"Tool 'search_knowledge_base' is not implemented yet.\"}",
+    "created_at": "2026-12-17T10:30:45.989Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 144,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool escalate_to_manager with {'case_summary': 'Customer User ID: 3 is requesting a refund for order 6 (CoolBreeze 2 Ton 5 Star Inverter Cassette AC). The order was placed on 27 Apr 25 and is currently in dispatched status, approximately 598 days ago. The customer has a prior approved refund on order 7 for a different AC. Requesting manager decision on this refund request.'}",
+    "created_at": "2026-12-17T10:30:47.602Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 145,
+  "fields": {
+    "conversation": 7,
+    "event_type": "manager",
+    "message": "Case received for review: Customer User ID: 3 is requesting a refund for order 6 (CoolBreeze 2 Ton 5 Star Inverter Cassette AC). The order was placed on 27 Apr 25 and is currently in dispatched status, approximately 598 days a",
+    "created_at": "2026-12-17T10:30:47.632Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 146,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool assess_fraud_risk with {'user_id': 3}",
+    "created_at": "2026-12-17T10:30:55.346Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 147,
+  "fields": {
+    "conversation": 7,
+    "event_type": "risk",
+    "message": "Assessing fraud risk for user 3",
+    "created_at": "2026-12-17T10:30:55.367Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 148,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_call",
+    "message": "Calling tool get_customer_risk_profile with {'user_id': 3}",
+    "created_at": "2026-12-17T10:30:56.146Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 149,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "get_customer_risk_profile returned: {'user_id': 3, 'total_orders': 3, 'total_refund_requests': 1, 'refunds_last_90_days': 0, 'denied_refunds': 0, 'approved_refunds': 1, 'pending_refunds': 0, 'refund_to_order_ratio': 0.33}",
+    "created_at": "2026-12-17T10:30:56.179Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 150,
+  "fields": {
+    "conversation": 7,
+    "event_type": "risk",
+    "message": "- **Risk Level:** LOW\n- **Key Signals:** \n  - The customer has placed a total of 3 orders and requested only 1 refund.\n  - The refund was approved (0 denied, 0 pending), resulting in a refund-to-order ratio of 0.33.\n  - There have been no refund requests in the last 90 days.\n  - This is an isolated, normal support interaction rather than a recurring fraud pattern.\n- **Recommendation:** Proceed normally. No restriction or denial is necessary for this customer.",
+    "created_at": "2026-12-17T10:30:57.123Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 151,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "assess_fraud_risk returned: - **Risk Level:** LOW\n- **Key Signals:** \n  - The customer has placed a total of 3 orders and requested only 1 refund.\n  - The refund was approved (0 denied, 0 pending), resulting in a refund-to-order ratio of 0.33.\n  - There have been no refund requests in the last 90 days.\n  - This is an isolated, normal support interaction rather than a recurring fraud pattern.\n- **Recommendation:** Proceed normally. No restriction or denial is necessary for this customer.",
+    "created_at": "2026-12-17T10:30:57.139Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 152,
+  "fields": {
+    "conversation": 7,
+    "event_type": "manager",
+    "message": "**Decision:** Deny refund\n\n**Reason:** The order was placed approximately 598 days ago and is currently in dispatched status, which is far outside our standard return and refund policy timeframe. Additionally, while the customer's fraud risk is low, issuing a refund for an item dispatched nearly two years ago violates company policy.",
+    "created_at": "2026-12-17T10:31:00.710Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 153,
+  "fields": {
+    "conversation": 7,
+    "event_type": "tool_result",
+    "message": "escalate_to_manager returned: **Decision:** Deny refund\n\n**Reason:** The order was placed approximately 598 days ago and is currently in dispatched status, which is far outside our standard return and refund policy timeframe. Additionally, while the customer's fraud risk is low, issuing a refund for an item dispatched nearly two years ago violates company policy.",
+    "created_at": "2026-12-17T10:31:00.723Z"
+  }
+},
+{
+  "model": "support.agentlog",
+  "pk": 154,
+  "fields": {
+    "conversation": 7,
+    "event_type": "final",
+    "message": "I understand you are looking for a refund on your order, but since this order was placed some time ago, I have shared your case details with my manager. I will review their decision and get back to you shortly regarding the status of your request.",
+    "created_at": "2026-12-17T10:31:01.769Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "108",
+    "object_repr": "agent: I have checked the order details for order number ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "107",
+    "object_repr": "user: give order details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "106",
+    "object_repr": "agent: I understand you would like a refund for order num",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "105",
+    "object_repr": "user: i want refund",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "104",
+    "object_repr": "agent: Hello. I am still reviewing your situation with my",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "103",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "102",
+    "object_repr": "agent: I have checked your refund history and can confirm",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "101",
+    "object_repr": "user: refund details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "100",
+    "object_repr": "agent: I see that you have one previous refund on record ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "99",
+    "object_repr": "user: refund details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "98",
+    "object_repr": "user: tell the refund details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "97",
+    "object_repr": "user: my refund details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "96",
+    "object_repr": "agent: I have checked your order details again, and it co",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "95",
+    "object_repr": "user: check my order details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "94",
+    "object_repr": "agent: I have checked your order details and can see that",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "93",
+    "object_repr": "user: check my order details",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "92",
+    "object_repr": "agent: I am sorry to see that your order has been pending",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "91",
+    "object_repr": "user: where is my order?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "90",
+    "object_repr": "agent: I see your order for the CoolBreeze 2 Ton 3 Star S",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "89",
+    "object_repr": "user: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "88",
+    "object_repr": "agent: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "87",
+    "object_repr": "user: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "86",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "85",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "84",
+    "object_repr": "agent: heey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "83",
+    "object_repr": "user: heey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "82",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "81",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "80",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "79",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "78",
+    "object_repr": "user: hih",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "77",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "76",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "75",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "74",
+    "object_repr": "user: k",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "73",
+    "object_repr": "user: m",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "72",
+    "object_repr": "user: hey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "71",
+    "object_repr": "agent: yes",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "70",
+    "object_repr": "user: yes",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "69",
+    "object_repr": "agent: okay",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "68",
+    "object_repr": "user: okay",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "67",
+    "object_repr": "agent: no order 2",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "66",
+    "object_repr": "user: no order 2",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "65",
+    "object_repr": "agent: order 2?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "64",
+    "object_repr": "user: order 2?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "63",
+    "object_repr": "agent: share",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "62",
+    "object_repr": "user: share",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "61",
+    "object_repr": "agent: hey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "60",
+    "object_repr": "user: hey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "59",
+    "object_repr": "agent: df",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "58",
+    "object_repr": "user: df",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "57",
+    "object_repr": "agent: hey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "56",
+    "object_repr": "user: hey",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "55",
+    "object_repr": "agent: yes",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "54",
+    "object_repr": "user: yes",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "53",
+    "object_repr": "agent: 12222222222222222222222",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "52",
+    "object_repr": "user: 12222222222222222222222",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "51",
+    "object_repr": "agent: ok",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "50",
+    "object_repr": "user: ok",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "49",
+    "object_repr": "agent: priya",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "48",
+    "object_repr": "user: priya",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "47",
+    "object_repr": "agent: there is no 122222 this order then how did you tel",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "46",
+    "object_repr": "user: there is no 122222 this order then how did you tel",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "45",
+    "object_repr": "agent: order number is 122222",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 65,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "44",
+    "object_repr": "user: order number is 122222",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 66,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "43",
+    "object_repr": "agent: 2",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 67,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "42",
+    "object_repr": "user: 2",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 68,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "41",
+    "object_repr": "agent: are you human?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 69,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "40",
+    "object_repr": "user: are you human?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 70,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "39",
+    "object_repr": "agent: how many orders i have?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 71,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "38",
+    "object_repr": "user: how many orders i have?",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 72,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "37",
+    "object_repr": "agent: hi maya",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 73,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "36",
+    "object_repr": "user: hi maya",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 74,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "35",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 75,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "34",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 76,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "33",
+    "object_repr": "agent: s",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 77,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "32",
+    "object_repr": "user: s",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 78,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "31",
+    "object_repr": "agent: hl",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 79,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "30",
+    "object_repr": "user: hl",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 80,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "29",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 81,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "28",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 82,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "27",
+    "object_repr": "agent: ou",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 83,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "26",
+    "object_repr": "user: ou",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 84,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "25",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 85,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "24",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 86,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "23",
+    "object_repr": "agent: hiiiiiiiiii",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 87,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "22",
+    "object_repr": "user: hiiiiiiiiii",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 88,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "21",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 89,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "20",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 90,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "19",
+    "object_repr": "agent: 12333",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 91,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "18",
+    "object_repr": "user: 12333",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 92,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "17",
+    "object_repr": "agent: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 93,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "16",
+    "object_repr": "user: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 94,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "15",
+    "object_repr": "agent: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 95,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "14",
+    "object_repr": "user: where is my order",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 96,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "13",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 97,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "12",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 98,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "11",
+    "object_repr": "agent: order need to cancel",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 99,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "10",
+    "object_repr": "user: order need to cancel",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 100,
+  "fields": {
+    "action_time": "2026-12-15T10:16:43.167Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "9",
+    "object_repr": "agent: v",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 101,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "8",
+    "object_repr": "user: v",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 102,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "7",
+    "object_repr": "agent: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 103,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "6",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 104,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "5",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 105,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "4",
+    "object_repr": "agent: ji",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 106,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "3",
+    "object_repr": "user: ji",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 107,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "2",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 108,
+  "fields": {
+    "action_time": "2026-12-15T10:16:50.851Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "message"
+    ],
+    "object_id": "1",
+    "object_repr": "user: hi",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 109,
+  "fields": {
+    "action_time": "2026-12-15T10:16:56.552Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "3",
+    "object_repr": "Conversation #3 - priya /Order #10",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 110,
+  "fields": {
+    "action_time": "2026-12-15T10:16:56.552Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "2",
+    "object_repr": "Conversation #2 - priya /Order #7",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 111,
+  "fields": {
+    "action_time": "2026-12-15T10:16:56.552Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "1",
+    "object_repr": "Conversation #1 - priya /Order #6",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 112,
+  "fields": {
+    "action_time": "2026-12-15T11:05:22.482Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "object_id": "5",
+    "object_repr": "fraud_test",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 113,
+  "fields": {
+    "action_time": "2026-12-17T10:27:42.425Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "6",
+    "object_repr": "Conversation #6 - priya /Order #6",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 114,
+  "fields": {
+    "action_time": "2026-12-17T10:27:42.425Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "5",
+    "object_repr": "Conversation #5 - fraud_test /Order #11",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 115,
+  "fields": {
+    "action_time": "2026-12-17T10:27:42.425Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "support",
+      "conversation"
+    ],
+    "object_id": "4",
+    "object_repr": "Conversation #4 - priya /Order #10",
+    "action_flag": 3,
+    "change_message": ""
+  }
+}
+]
