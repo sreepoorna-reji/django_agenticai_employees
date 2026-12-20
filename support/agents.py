@@ -2,7 +2,7 @@ from google import genai
 from google.genai import types
 from decouple import config
 from django.conf import settings
-from .tools import get_order_details, get_refund_history, check_delivery_status, get_customer_risk_profile 
+from .tools import get_order_details, get_refund_history, check_delivery_status, get_customer_risk_profile ,search_knowledge_base
 from .models import Conversation, Message, AgentLog
 from .event_queue import publish, DONE
 
@@ -252,6 +252,9 @@ def execute_tool(tool_name, tool_input, conversation=None):
     
     if tool_name == 'get_customer_risk_profile':
         return get_customer_risk_profile(tool_input['user_id'])
+
+    if tool_name == "search_knowledge_base":
+        return search_knowledge_base(tool_input["query"])
 
     return {"error": f"Tool '{tool_name}' is not implemented yet."}
 
