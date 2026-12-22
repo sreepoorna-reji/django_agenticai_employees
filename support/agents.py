@@ -6,6 +6,7 @@ from .tools import get_order_details, get_refund_history, check_delivery_status,
 from .models import Conversation, Message, AgentLog
 from .event_queue import publish, DONE
 
+
 #initialize gemini client
 client = genai.Client(api_key=settings.GEMINI_API_KEY)
 

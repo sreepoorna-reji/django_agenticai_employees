@@ -1,4 +1,5 @@
 
+from support.langchain_agents import run_support_agent_langchain
 from support.models import Conversation, Message
 from django.shortcuts import render, get_object_or_404
 import json
@@ -25,7 +26,9 @@ def chat(request, order_id):
         Message.objects.create(conversation=conversation, role="user", content=user_message)
         publish(conversation.id, {"type": "user_message", "message": user_message})
         #send user message &conversation msg to llm
-        reply = run_support_agent(user_message, conversation.id, order.id, request.user.id)
+        #reply = run_support_agent(user_message, conversation.id, order.id, request.user.id)
+
+        reply = run_support_agent_langchain(user_message, conversation.id, order.id, request.user.id)
         #store the llm reply
         Message.objects.create(conversation=conversation, role="agent", content=reply)
 
